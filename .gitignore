@@ -8,3 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
+
+profiles.yml
+aws_dbt_snowflake_project1/profiles.yml
